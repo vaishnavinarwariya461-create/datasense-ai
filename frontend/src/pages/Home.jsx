@@ -194,11 +194,12 @@ export default function Home() {
           </span>
         </Link>
 
-        <div className="hidden md:flex items-center gap-8 text-xs font-bold uppercase tracking-wider text-slate-300">
-          <a href="#bento" className="hover:text-cyan-400 transition-colors">Bento Features</a>
+        <div className="hidden md:flex items-center gap-7 text-xs font-bold uppercase tracking-wider text-slate-300">
+          <a href="#bento" className="hover:text-cyan-400 transition-colors">Features</a>
           <a href="#how-it-works" className="hover:text-purple-400 transition-colors">How It Works</a>
-          <a href="#showcase" className="hover:text-pink-400 transition-colors">Showcase</a>
           <a href="#pricing" className="hover:text-cyan-400 transition-colors">Pricing</a>
+          <Link to="/guides" className="hover:text-pink-400 transition-colors">Guides</Link>
+          <Link to="/about" className="hover:text-cyan-400 transition-colors">About</Link>
         </div>
 
         <div className="flex items-center gap-3">
@@ -958,6 +959,11 @@ export default function Home() {
           <a href="#bento" className="hover:text-white transition-colors">Features</a>
           <a href="#pricing" className="hover:text-white transition-colors">Pricing</a>
           <Link to="/templates" className="hover:text-white transition-colors">Templates</Link>
+          <Link to="/guides" className="hover:text-white transition-colors">Guides</Link>
+          <Link to="/about" className="hover:text-white transition-colors">About Us</Link>
+          <Link to="/privacy-policy" className="hover:text-white transition-colors">Privacy Policy</Link>
+          <Link to="/terms" className="hover:text-white transition-colors">Terms</Link>
+          <Link to="/contact" className="hover:text-white transition-colors">Contact</Link>
           <a
             href="https://www.linkedin.com/in/neeraj-narwariya-45a39b349"
             target="_blank"

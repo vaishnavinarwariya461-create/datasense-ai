@@ -12,6 +12,11 @@ import AdvancedCharts from './pages/AdvancedCharts';
 import WhatIfStudio from './pages/WhatIfStudio';
 import Templates from './pages/Templates';
 import Compare from './pages/Compare';
+import Guides from './pages/Guides';
+import About from './pages/About';
+import PrivacyPolicy from './pages/PrivacyPolicy';
+import Terms from './pages/Terms';
+import Contact from './pages/Contact';
 import { AdPopup } from './components/Monetization/AdBanner';
 import { checkUrlForProKey } from './utils/license';
 
@@ -27,8 +32,13 @@ export default function App() {
   return (
     <BrowserRouter>
       <Routes>
-        {/* Landing */}
+        {/* Landing & Content / Legal Pages */}
         <Route path="/" element={<Home />} />
+        <Route path="/guides" element={<Guides />} />
+        <Route path="/about" element={<About />} />
+        <Route path="/privacy-policy" element={<PrivacyPolicy />} />
+        <Route path="/terms" element={<Terms />} />
+        <Route path="/contact" element={<Contact />} />
 
         {/* App — no login required */}
         <Route path="/dashboard" element={<Layout><Dashboard /></Layout>} />
